@@ -1,0 +1,13 @@
+*.gpc
+*.gph
+*.zip
+*.7z
+*.rar
+.env
+.env.*
+*.key
+*.pem
+*.log
+build/
+local/
+backups/
